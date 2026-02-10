@@ -1,0 +1,7 @@
+# Системный мусор
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Настройки редактора
+.vscode/

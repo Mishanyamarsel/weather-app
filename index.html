@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прогноз погоды</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3222/3222800.png">
+</head>
+<body>
+    <nav class="nav-menu">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="cloudy-day.png" alt="">
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Главная</a>
+                <a href="about.html" class="nav-link">О сайте</a>
+            </div>
+        </div>
+    </nav>
+    <h1>Узнай погоду в своем городе:</h1>
+    <input type="text" id="cityInput" placeholder="Введите город">
+    <input type="button" id="searchBtn" value="Искать">
+    <div id="weatherResult"></div>
+    <footer class="footer">
+        <h5>точный прогноз погоды | сделанно в 2026 году</h5>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
